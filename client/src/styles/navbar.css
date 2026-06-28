@@ -1,0 +1,18 @@
+.nav-link {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 3px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  border-bottom: 2px solid #ff5a5f;
+}
+
+/* Active page */
+.nav-link.active {
+  border-bottom: 2px solid #ff5a5f;
+}

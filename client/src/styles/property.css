@@ -1,0 +1,52 @@
+.add-property-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.property-form {
+  width: 500px;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.property-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.property-input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.property-textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  height: 100px;
+}
+
+.property-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.property-btn:hover {
+  background: #1e3c72;
+}
